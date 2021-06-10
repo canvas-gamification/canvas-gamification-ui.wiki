@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="150" height="150" alt="Gamification Logo" src="https://avatars.githubusercontent.com/u/75392476?s=200&v=4">
+  <img width="144" height="144" alt="Gamification Logo" src="https://avatars.githubusercontent.com/u/75392476?s=200&v=4">
 </p>
 
 
