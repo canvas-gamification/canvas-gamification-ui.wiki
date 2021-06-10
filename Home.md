@@ -3,7 +3,9 @@
 </p>
 
 
-Welcome to the `canvas-gamification` wiki! This wiki is meant to serve as a general guide/introduction to the project for all those willing to contribute. Below is some general information about the project. For other information, take a look at the sidebar of the wiki to see all of our other pages.
+Welcome to the `canvas-gamification` wiki! This wiki is meant to serve as a general guide/introduction to the project for all those willing to contribute. Below is some general information about the project. 
+
+**For further information, take a look at the sidebar of the wiki to see all of our other pages.**
 
 # General Information
 ## What is Canvas Gamification?
