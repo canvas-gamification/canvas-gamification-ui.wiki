@@ -9,7 +9,7 @@ Welcome to the `canvas-gamification` wiki! This wiki is meant to serve as a gene
 
 # General Information
 ## What is Canvas Gamification?
-Canvas Gamification is a project being supervised by Dr.Bowen Hui and being developed by students at UBC Okanagan. The main goal is to develop a fully-fledged website that serves as a hub for extra credit for Canvas courses at UBC. This website seeks to "gamify" the learning process, making learning and practicing fun and engaging by providing rewards to the students for their time spent on the website. 
+Canvas Gamification is a project being developed by students at UBC Okanagan. The main goal is to develop a fully-fledged website that serves as a hub for extra credit for Canvas courses at UBC. This website seeks to "gamify" the learning process, making learning and practicing fun and engaging by providing rewards to the students for their time spent on the website. 
 
 ## What are the frameworks being used to develop the project?
 The project is being developed using the [Angular](https://angular.io/) framework for the front-end and the [Django REST Framework](https://www.django-rest-framework.org/) for the back-end.
