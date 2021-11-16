@@ -1,4 +1,4 @@
-# Taiga UI Design Formatting
+# Taiga UI Design and Formatting
 While implementing components and designs with Taiga-UI, follow these rules when you need to add new components or re-design old ones
 
 Taiga UI Documentation:
