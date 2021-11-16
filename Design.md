@@ -4,7 +4,7 @@ While implementing components and designs with Taiga-UI, follow these rules when
 Taiga UI Documentation:
 [https://taiga-ui.dev](https://taiga-ui.dev)
 
-## Headings:
+## Headings
 
 [https://taiga-ui.dev/typography](https://taiga-ui.dev/typography)
 
@@ -15,11 +15,11 @@ Taiga UI Documentation:
 * Forms → `tui-form__heading`
 * Page Headings → `tui-text_h3 tui-space_vertical-10`
 
-## Forms:
+## Forms
 
 [https://taiga-ui.dev/form](https://taiga-ui.dev/form)
 
-## Buttons:
+## Buttons
 
 [https://taiga-ui.dev/components/button](https://taiga-ui.dev/components/button)
 
@@ -37,7 +37,7 @@ Taiga UI Documentation:
 <!-- This then allows the buttons to be mobile responsive (They stack and have 100% width when in mobile view) -->
 ```
 
-## Alignments:
+## Alignments
 
 [https://taiga-ui.dev/spaces](https://taiga-ui.dev/spaces)
 
@@ -48,7 +48,7 @@ Taiga UI Documentation:
 
 ***This is for general spacing, use good judgement if these do not feel correct***
 
-## Dialogs (Modals):
+## Dialogs (Modals)
 
 [https://taiga-ui.dev/components/dialog](https://taiga-ui.dev/components/dialog)
 
@@ -57,7 +57,7 @@ Taiga UI Documentation:
   * `closeable` → `false`
 * Include closing/resolving buttons at bottom of dialog instead
 
-## Islands (Cards):
+## Islands (Cards)
 
 [https://taiga-ui.dev/components/island](https://taiga-ui.dev/components/island)
 
