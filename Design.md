@@ -29,13 +29,13 @@ Taiga UI Documentation:
 * Secondary button but unrelated action → `whiteblock-active`
 * To place buttons side by side use the form button classes → `tui-form__button`:
 
-  ```html
-  <div class='tui-form__buttons'>
-      <button ... class='tui-form__button'>
-      ...
-  </div>
-  <!-- This then allows the buttons to be mobile responsive (They stack and have 100% width when in mobile view) -->
-  ```
+```html
+<div class='tui-form__buttons'>
+    <button ... class='tui-form__button'>
+    ...
+</div>
+<!-- This then allows the buttons to be mobile responsive (They stack and have 100% width when in mobile view) -->
+```
 
 ## Alignments:
 
